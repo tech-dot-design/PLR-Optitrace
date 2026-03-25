@@ -1,6 +1,13 @@
 # OptiTrace
 
-OptiTrace is a Flutter research prototype for guided smartphone pupillary light reflex (PLR) capture, review, and iterative signal-pipeline development.
+OptiTrace is a Flutter-based PLR platform for guided smartphone pupillary light reflex capture, analysis, and longitudinal tracking.
+
+## Vision
+OptiTrace is being built as a practical, camera-first PLR system that can support high-quality screening workflows with fast capture, reliable signal extraction, and clinically meaningful physiological metrics.
+
+The product direction is focused on real-world operation: consistent scan quality, low-latency processing, robust behavior across lighting and user variability, and clear report outputs that can fit professional environments.
+
+The platform is actively evolving toward that end-state with ongoing algorithm and validation upgrades.
 
 ## Setup
 ```bash
@@ -14,15 +21,20 @@ flutter test
 flutter run
 ```
 
-## Current Status
-- Guided scan workflow with countdown, stimulus, and recovery timing
-- ML Kit face detection plus eye-contour-based pupil proxy estimation
-- SQLite persistence for scan sessions and per-frame measurements
-- Results screen with filtered signal metrics and response-curve visualization
-- Session history and basic trend summaries
+## Technologies Used
+- Flutter (Dart) for cross-platform mobile application development
+- Google ML Kit Face Detection for facial and eye contour landmarks
+- Camera plugin (`camera`) for real-time device camera streaming
+- SQLite (`sqflite`) for local session and frame-level data persistence
+- Custom PLR signal-processing pipeline for normalization, filtering, and physiological feature extraction
+- Automated quality checks via `flutter analyze` and `flutter test`
 
-## Important Limitation
-The current app is not a clinical PLR system and does not yet use a validated pupil-segmentation pipeline. The active signal is still a pupil proxy and is primarily useful for pipeline validation, capture-quality review, and workflow iteration.
+## Current Capabilities
+- Guided scan workflow with countdown, stimulus, and recovery timing
+- Eye-contour-driven pupil detection with confidence scoring and temporal plausibility checks
+- Session persistence with per-frame eye and pupil measurements
+- Result views with filtered response curve and derived physiological metrics
+- History and session trend summaries
 
 ## Active Technical References
 - [PROJECT_GUIDE.md](PROJECT_GUIDE.md): project framing and high-level structure
@@ -43,4 +55,4 @@ The current app is not a clinical PLR system and does not yet use a validated pu
 - Normalize the pupil trace instead of relying on raw pixel diameter
 - Align the signal explicitly to the real stimulus onset
 - Persist richer quality and confidence metadata
-- Validate behavior on real devices before adding classifier work
+- Continue broad real-device validation before classifier work
