@@ -1,6 +1,6 @@
 # OptiTrace
 
-OptiTrace is a Flutter-based PLR platform for guided smartphone pupillary light reflex capture, analysis, and longitudinal tracking.
+OptiTrace is a Flutter-based PLR platform for guided smartphone pupillary light reflex capture, analysis, and longitudinal tracking and analysing the consumption of drugs.
 
 ## Vision
 OptiTrace is being built as a practical, camera-first PLR system that can support high-quality screening workflows with fast capture, reliable signal extraction, and clinically meaningful physiological metrics.
@@ -36,12 +36,6 @@ flutter run
 - Result views with filtered response curve and derived physiological metrics
 - History and session trend summaries
 
-## Active Technical References
-- [PROJECT_GUIDE.md](PROJECT_GUIDE.md): project framing and high-level structure
-- [IMPLEMENTATION_LOG.md](IMPLEMENTATION_LOG.md): milestone-by-milestone implementation history
-- [SIGNAL_PROCESSING_PLAN.md](SIGNAL_PROCESSING_PLAN.md): current protocol, active signal pipeline, limitations, and planned eye-first redesign
-- [OptiTrace_Conversation.md](OptiTrace_Conversation.md): dated AI-user review log, including current failure analysis and remediation path
-- [REAL_WORLD_ROADMAP.md](REAL_WORLD_ROADMAP.md): end-state product vision, real-world use cases, and staged engineering roadmap
 
 ## Current App Flow
 1. Open the home screen.
